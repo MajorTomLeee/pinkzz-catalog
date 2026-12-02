@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:02:34.393Z",
+  "generatedAt": "2026-12-02T09:41:04.401Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
@@ -19,7 +19,7 @@
       "sourceKey": "accounting-research",
       "ok": true,
       "count": 14,
-      "issue": "2026年 第7期"
+      "issue": "2026年 第8期"
     },
     {
       "sourceKey": "economic-research",
@@ -1369,72 +1369,16 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007001",
+      "id": "ncp-hjyj2026008001",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "可持续发展视角下财务管理理论与方法体系的改进",
+      "title": "准则筑基二十载 赋能发展向未来——中国会计审计准则体系发布20周年综述",
       "sourceName": "会计研究",
-      "author": "薛爽",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007001",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-hjyj2026007002",
-      "sourceKey": "accounting-research",
-      "itemType": "paper",
-      "title": "从数据要素到数据资产的财会监督体系变革",
-      "sourceName": "会计研究",
-      "author": "王艳、赵超、徐亮、尹珏林",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007002",
-      "category": "AI与组织",
-      "tags": [
-        "AI与组织",
-        "数字化",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-hjyj2026007003",
-      "sourceKey": "accounting-research",
-      "itemType": "paper",
-      "title": "数据资源驱动制造企业价值创造的机制演进——基于资源编排理论的纵向单案例研究",
-      "sourceName": "会计研究",
-      "author": "韩小芳、李昱霖、梅家秀",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007003",
-      "category": "AI与组织",
-      "tags": [
-        "AI与组织",
-        "数字化",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-hjyj2026007004",
-      "sourceKey": "accounting-research",
-      "itemType": "paper",
-      "title": "同行信息披露与相对业绩评价：来自准自然实验的证据",
-      "sourceName": "会计研究",
-      "author": "吴武清、章柳漪、张锴滨、王梦凯",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007004",
+      "author": "",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008001",
       "category": "企业管理",
       "tags": [
         "企业管理",
@@ -1444,16 +1388,16 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007005",
+      "id": "ncp-hjyj2026008002",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "企业可持续发展信息可视化披露能缓解评级分歧吗——基于视觉AI技术的分析",
+      "title": "强制性环保信息披露与企业组织架构绿色转型",
       "sourceName": "会计研究",
-      "author": "赵玮琪、钟马、徐光华、Yasir Shahab",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007005",
+      "author": "叶康涛、芦旭、王朝晖",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008002",
       "category": "企业管理",
       "tags": [
         "企业管理",
@@ -1463,16 +1407,35 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007006",
+      "id": "ncp-hjyj2026008003",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "主动披露违规行为与债务融资成本：基于违规买卖股票的经验证据",
+      "title": "环境信息披露政策文本趋同与企业权益资本成本",
       "sourceName": "会计研究",
-      "author": "罗进辉、李原、林宁",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007006",
+      "author": "刘成、黄俊、陈信元、高心仪",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008003",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-hjyj2026008004",
+      "sourceKey": "accounting-research",
+      "itemType": "paper",
+      "title": "金融衍生品监管影响跨境投资企业会计稳健性吗——基于金融衍生品监管指数（FDRI）的实证分析",
+      "sourceName": "会计研究",
+      "author": "赵峰、刘鹏、孙海慧、胡潇予",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008004",
       "category": "资本市场",
       "tags": [
         "资本市场",
@@ -1482,16 +1445,35 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007007",
+      "id": "ncp-hjyj2026008005",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "成本粘性会影响出口企业的质量竞争策略吗——基于海关数据的经验研究",
+      "title": "IPO问题导向式监管与机构投资者网下询价意见分歧——基于交易所现场督导的经验证据",
       "sourceName": "会计研究",
-      "author": "许浩然、邓云峰、张胜",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007007",
+      "author": "王禹、俞珺楠、赖才林、高琪",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008005",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-hjyj2026008006",
+      "sourceKey": "accounting-research",
+      "itemType": "paper",
+      "title": "信息披露的可视化与社会化信息交互何以促进研发创新？——基于B站社交平台的科创企业业务信息推送与用户大数据研究",
+      "sourceName": "会计研究",
+      "author": "曾雪云、柴佳、费一洋、潘凡安",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008006",
       "category": "AI与组织",
       "tags": [
         "AI与组织",
@@ -1501,16 +1483,54 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007008",
+      "id": "ncp-hjyj2026008007",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "破局数据流通困境：国资数据集团如何赋能企业创新？",
+      "title": "银行业竞争与企业分类转移盈余管理：理论模型与经验证据",
       "sourceName": "会计研究",
-      "author": "刘金钊、王伊晴、李美萱、毛新述",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007008",
+      "author": "廖敬贤、彭方平、王继洲、何锦安",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008007",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-hjyj2026008008",
+      "sourceKey": "accounting-research",
+      "itemType": "paper",
+      "title": "产品市场竞争与公司创新失败——来自专利驳回撤回的证据",
+      "sourceName": "会计研究",
+      "author": "梁上坤、王思超、薛慰至",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008008",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-hjyj2026008009",
+      "sourceKey": "accounting-research",
+      "itemType": "paper",
+      "title": "人工智能漂洗与企业金融投资——基于三重压力机制的研究",
+      "sourceName": "会计研究",
+      "author": "阳旸、张迎迎、刘姝雯、祝勇军",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008009",
       "category": "AI与组织",
       "tags": [
         "AI与组织",
@@ -1520,16 +1540,35 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007009",
+      "id": "ncp-hjyj2026008010",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "双边溢出与双重红利：国有资本参股对民营企业产业链上下游企业数字化转型的影响",
+      "title": "战略联盟与企业边界重构：基于子公司处置决策的经验证据",
       "sourceName": "会计研究",
-      "author": "任广乾、景曼、陈潇潇、李飞",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007009",
+      "author": "蔡利、张思刚、唐凯桃",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008010",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-hjyj2026008011",
+      "sourceKey": "accounting-research",
+      "itemType": "paper",
+      "title": "业财融合、税收规避与税务风险——基于企业招聘数据的实证研究",
+      "sourceName": "会计研究",
+      "author": "赵祎曈、刘行、陈松",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008011",
       "category": "AI与组织",
       "tags": [
         "AI与组织",
@@ -1539,16 +1578,35 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007010",
+      "id": "ncp-hjyj2026008012",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "非上市企业信用信息公开与上市公司投资效率",
+      "title": "资本市场制度型开放如何服务实体经济“稳就业”？——基于A股纳入MSCI的具体场景",
       "sourceName": "会计研究",
-      "author": "贾凡胜、李沙沙、李广众",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007010",
+      "author": "赵艳平、韩颜祯、马新啸",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008012&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008012",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-hjyj2026008013",
+      "sourceKey": "accounting-research",
+      "itemType": "paper",
+      "title": "审计项目质量复核人员专职化与审计质量",
+      "sourceName": "会计研究",
+      "author": "张艺民、吴联生、黄利鑫",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008013",
       "category": "企业管理",
       "tags": [
         "企业管理",
@@ -1558,76 +1616,20 @@
       "rightsStatus": "source_download"
     },
     {
-      "id": "ncp-hjyj2026007011",
+      "id": "ncp-hjyj2026008014",
       "sourceKey": "accounting-research",
       "itemType": "paper",
-      "title": "随机抽查制度下监管人力资源配置效率研究",
+      "title": "人工智能赋能会计创新发展的理论研究与实践动态——中国会计学会2026年学术年会观点综述",
       "sourceName": "会计研究",
-      "author": "褚剑",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007011",
-      "category": "企业管理",
+      "author": "陈丽芳、王浩宇、高思凡",
+      "issue": "2026年 第8期",
+      "publishedAt": "2026-08-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026008014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026008014",
+      "category": "AI与组织",
       "tags": [
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-hjyj2026007012",
-      "sourceKey": "accounting-research",
-      "itemType": "paper",
-      "title": "国家审计工作的系统观：基于物理—事理—人理方法论的构建",
-      "sourceName": "会计研究",
-      "author": "黄溶冰、李宗彦",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007012&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007012",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-hjyj2026007013",
-      "sourceKey": "accounting-research",
-      "itemType": "paper",
-      "title": "本土会计师事务所审计师群体的形成动因及运行机理——基于客户资源保存视角的案例研究",
-      "sourceName": "会计研究",
-      "author": "胡国强、邹冰清、王海、肖泽忠",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007013",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-hjyj2026007014",
-      "sourceKey": "accounting-research",
-      "itemType": "paper",
-      "title": "面向“十五五”开局与国家治理现代化的中国自主政府会计知识体系深化与创新——中国会计学会政府会计学术年会（2026）会议综述",
-      "sourceName": "会计研究",
-      "author": "陈文川、闫寒、陈菁",
-      "issue": "2026年 第7期",
-      "publishedAt": "2026-07-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=HJYJ2026007014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=HJYJ2026007014",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "企业管理",
+        "AI与组织",
+        "数字化",
         "最新一期"
       ],
       "rightsStatus": "source_download"
