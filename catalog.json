@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T17:22:59.941Z",
+  "generatedAt": "2026-12-09T02:59:42.084Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
       "sourceKey": "cn-rural-economy",
       "ok": true,
-      "count": 9,
-      "issue": "2026年 第10期"
+      "count": 7,
+      "issue": "2026年 第11期"
     },
     {
       "sourceKey": "economic-management",
@@ -53,6 +53,135 @@
     }
   ],
   "items": [
+    {
+      "id": "ncp-zgncjj2026011001",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "农业新质生产力发展与生产关系重构——基于“自然依赖性弱化”的理论逻辑",
+      "sourceName": "中国农村经济",
+      "author": "罗必良",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011001",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "三农",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011003",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "气候风险下主要贸易伙伴国与中国大豆市场间的价格溢出效应研究",
+      "sourceName": "中国农村经济",
+      "author": "刘璐、张国琳、张帮正",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011003",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011005",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "农村集体经济组织设立公司的理论阐释与路径分析",
+      "sourceName": "中国农村经济",
+      "author": "李灿、伍海清",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011005",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "三农",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011006",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "村庄产业融合何以赋能村集体经营性资产价值实现——基于利益联结机制与风险治理边界的思考",
+      "sourceName": "中国农村经济",
+      "author": "吴明月、杨舒怡、陈晓楠",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011006",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011008",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "子女升学压力何以影响城乡劳动力流动",
+      "sourceName": "中国农村经济",
+      "author": "袁璐璐、罗楚亮、郭晴",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011008",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011009",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "县域医疗卫生共同体建设能否减轻居民就医负担",
+      "sourceName": "中国农村经济",
+      "author": "刘晓楠、胡乃元、周佳宝、王家合",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011009",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011010",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "《中国农村经济》关于规范生成式人工智能工具使用的公告",
+      "sourceName": "中国农村经济",
+      "author": "",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011010",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "三农",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
     {
       "id": "ncp-sjjj2026011001",
       "sourceKey": "world-economy",
@@ -471,176 +600,6 @@
       "category": "企业管理",
       "tags": [
         "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010001",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "健全乡村振兴多元投入格局的理论逻辑与实现路径——基于政府和市场协同视角",
-      "sourceName": "中国农村经济",
-      "author": "黄惠春、陈佳敏",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010001",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010002",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "党建引领乡村环境内源式治理的实践逻辑——以浙江省“千万工程”三个样板村为例",
-      "sourceName": "中国农村经济",
-      "author": "张鹏月、王海芝、赵月枝、马荟",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010002",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010003",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "“人工智能+”对农业绿色全要素生产率的影响——来自电商平台农业智能化设备销售数据的证据",
-      "sourceName": "中国农村经济",
-      "author": "彭馨、王源、李佳珈",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010003",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010004",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "农业产业园促进小农户融入数字化供应链：协同机制与制度逻辑",
-      "sourceName": "中国农村经济",
-      "author": "刘晨欢、王月、于晓华、阮俊虎",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010004",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010005",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "农村集体产权制度改革能否改善农村生产性公共品供给",
-      "sourceName": "中国农村经济",
-      "author": "饶清玲、钱龙",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010005",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010006",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "宅基地确权对农村劳动力迁移的影响",
-      "sourceName": "中国农村经济",
-      "author": "郝含涛、郑淋议、钱文荣",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010006",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010007",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "东西部协作县域结对帮扶的农民共同富裕效应",
-      "sourceName": "中国农村经济",
-      "author": "吕光明、宫晓芹、孙伯驰",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010007",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010008",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "中央企业参与乡村振兴的可持续内生动力与逻辑",
-      "sourceName": "中国农村经济",
-      "author": "赵浩华",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010008",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-zgncjj2026010009",
-      "sourceKey": "cn-rural-economy",
-      "itemType": "paper",
-      "title": "卫生与植物检疫监管距离对农业全球价值链参与的影响",
-      "sourceName": "中国农村经济",
-      "author": "董银果、周心怡、张琳琛",
-      "issue": "2026年 第10期",
-      "publishedAt": "2026-10-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026010009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026010009",
-      "category": "农商管理",
-      "tags": [
-        "农商管理",
-        "三农",
         "最新一期"
       ],
       "rightsStatus": "source_download"
