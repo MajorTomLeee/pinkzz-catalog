@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T02:59:42.084Z",
+  "generatedAt": "2026-12-09T19:35:42.306Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
       "sourceKey": "cn-rural-economy",
       "ok": true,
-      "count": 7,
+      "count": 10,
       "issue": "2026年 第11期"
     },
     {
@@ -73,6 +73,24 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-zgncjj2026011002",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "农产品期货上市对现货市场一体化的影响",
+      "sourceName": "中国农村经济",
+      "author": "汪元盛、冯芸",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011002",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-zgncjj2026011003",
       "sourceKey": "cn-rural-economy",
       "itemType": "paper",
@@ -86,6 +104,25 @@
       "category": "农商管理",
       "tags": [
         "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011004",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "政策性农业信贷担保对粮食可持续生产能力的影响",
+      "sourceName": "中国农村经济",
+      "author": "杨晓燕、董翀、冯兴元",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011004",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "三农",
         "最新一期"
       ],
       "rightsStatus": "source_download"
@@ -120,6 +157,24 @@
       "publishedAt": "2026-11-01",
       "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011006",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-zgncjj2026011007",
+      "sourceKey": "cn-rural-economy",
+      "itemType": "paper",
+      "title": "生态学视角下城乡融合发展的理论逻辑及实践策略",
+      "sourceName": "中国农村经济",
+      "author": "于法稳、代明慧、侯方淼",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=ZGNCJJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=ZGNCJJ2026011007",
       "category": "农商管理",
       "tags": [
         "农商管理",
