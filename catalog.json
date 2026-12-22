@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:53:33.859Z",
+  "generatedAt": "2026-12-22T04:46:20.086Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
@@ -47,9 +47,10 @@
     },
     {
       "sourceKey": "china-economic-quarterly",
-      "ok": true,
+      "ok": false,
       "count": 16,
-      "issue": "2026年 第5期"
+      "issue": "2026年 第5期",
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "items": [
@@ -372,7 +373,7 @@
       "author": "杜青青、谭小芬、李兴申",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsVThQMTZBMW16ekcycmJMbW5penBhWmlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011001",
       "category": "企业管理",
       "tags": [
@@ -391,7 +392,7 @@
       "author": "高华川、石颖、王群勇",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsZmhvbWU3M0pWM1h1TGYrbmh0NEZMRmlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011002",
       "category": "企业管理",
       "tags": [
@@ -410,7 +411,7 @@
       "author": "段巍、周昱彤",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsZWV0MkM3c1IwWFpwaTdnTWVURGJXRmlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011003",
       "category": "企业管理",
       "tags": [
@@ -428,7 +429,7 @@
       "author": "汪洋、郭玲",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsVyt4dk5pU29RVGZSNVdHT3cxa3VDZGlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011004",
       "category": "企业管理",
       "tags": [
@@ -447,7 +448,7 @@
       "author": "肖翰、徐翘楚、邹红、宋泽",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsY2h1c2w3NWhMRkV1WE14WjlmcGs3TmlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011005",
       "category": "企业管理",
       "tags": [
@@ -465,7 +466,7 @@
       "author": "马超、都阳",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsUndnK3NOVjIyUFJOUnNNUGJkWWwwOWlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011006",
       "category": "企业管理",
       "tags": [
@@ -483,7 +484,7 @@
       "author": "徐明",
       "issue": "2026年 第11期",
       "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "originalUrl": "https://www.ncpssd.cn/Literature/secure/articleinfo?params=NU5kc2pKejJHYnpYSWQxTTFSc2tsWCttY0srTjJNdGZXUjlWVTZHUUV5TmlUZ3piMXh5VndZZERtdCtKUlgvQlhucGRFWERlNHpFNkFxZitIWFZ0QmVSeWtNZVNUeUMyT2UxZVhubUZGVlhlYkFtT3lSaXJkbTNlVzZWYVpHSnZNYUk1cktrL0dMSHBncTdSSm5GWVp3PT0",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011007",
       "category": "企业管理",
       "tags": [
