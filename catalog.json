@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T03:54:56.981Z",
+  "generatedAt": "2026-12-23T12:51:02.050Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
@@ -24,7 +24,7 @@
     {
       "sourceKey": "economic-research",
       "ok": true,
-      "count": 2,
+      "count": 11,
       "issue": "2026年 第11期"
     },
     {
@@ -36,7 +36,7 @@
     {
       "sourceKey": "financial-research",
       "ok": true,
-      "count": 2,
+      "count": 11,
       "issue": "2026年 第10期"
     },
     {
@@ -48,7 +48,7 @@
     {
       "sourceKey": "china-economic-quarterly",
       "ok": true,
-      "count": 8,
+      "count": 18,
       "issue": "2026年 第6期"
     }
   ],
@@ -72,6 +72,42 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-jjxjk2026006002",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "心理因素测度与经济学研究",
+      "sourceName": "经济学（季刊）",
+      "author": "洪永淼、杨涵钦、彭妍、姚加权",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006002",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006003",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "普职分流改革的福利及分配效应——基于分流线参照点的动态结构模型量化分析",
+      "sourceName": "经济学（季刊）",
+      "author": "曹增栋、武翰涛、宋月萍",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006003",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-jjxjk2026006004",
       "sourceKey": "china-economic-quarterly",
       "itemType": "paper",
@@ -82,6 +118,79 @@
       "publishedAt": "2026-12-01",
       "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006004",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006005",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "基于社会规范演化视角的生育政策效果分析",
+      "sourceName": "经济学（季刊）",
+      "author": "刘圣辉、杨澄宇",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006005",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006006",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "全国统一大市场与中国地区制造业价值链生产阶段分工参与",
+      "sourceName": "经济学（季刊）",
+      "author": "任桐瑜、谢建国、洪小羽",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006006",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006007",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "线上服务消费：行为机理与主观福利评价",
+      "sourceName": "经济学（季刊）",
+      "author": "杨继生、方智伟",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006007",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006008",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "社保纠纷与企业雇佣决策——基于司法文书的证据",
+      "sourceName": "经济学（季刊）",
+      "author": "初虹、刘金东、褚洪良、王宝珠",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006008",
       "category": "企业管理",
       "tags": [
         "企业管理",
@@ -165,6 +274,43 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-jjxjk2026006013",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "政府涉企大数据公开提升了资本市场定价效率",
+      "sourceName": "经济学（季刊）",
+      "author": "贾凡胜、李广众、李沙沙",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006013",
+      "category": "AI与组织",
+      "tags": [
+        "AI与组织",
+        "数字化",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006014",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "奖惩机制对异质性集体合作的影响——演化博弈视角",
+      "sourceName": "经济学（季刊）",
+      "author": "谢安喆、雷婧星、胡涛",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006014",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-jjxjk2026006015",
       "sourceKey": "china-economic-quarterly",
       "itemType": "paper",
@@ -184,6 +330,25 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-jjxjk2026006016",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "地方融资平台持股上市公司与贷款定价",
+      "sourceName": "经济学（季刊）",
+      "author": "孙健、李鑫、朱立怡、佟岩",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006016&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006016",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-jjxjk2026006017",
       "sourceKey": "china-economic-quarterly",
       "itemType": "paper",
@@ -194,6 +359,24 @@
       "publishedAt": "2026-12-01",
       "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006017&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006017",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjxjk2026006018",
+      "sourceKey": "china-economic-quarterly",
+      "itemType": "paper",
+      "title": "《经济学（季刊）》第26卷总目录",
+      "sourceName": "经济学（季刊）",
+      "author": "",
+      "issue": "2026年 第6期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006018&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006018",
       "category": "企业管理",
       "tags": [
         "企业管理",
@@ -386,6 +569,24 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-jjyj2026011001",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "统筹扩大内需和深化供给侧结构性改革以畅通国民经济循环",
+      "sourceName": "经济研究",
+      "author": "谢地、齐向炜",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011001",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-jjyj2026011002",
       "sourceKey": "economic-research",
       "itemType": "paper",
@@ -405,6 +606,136 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-jjyj2026011003",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "数智化何以推动绿色化——来自制造业控股人工智能企业的证据",
+      "sourceName": "经济研究",
+      "author": "杨冕、张洪轩、谢泽宇",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011003",
+      "category": "AI与组织",
+      "tags": [
+        "AI与组织",
+        "数字化",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011004",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "企业集聚关联、数字技术赋能与供应链韧性——来自精细尺度多源地理信息及企业明细数据的证据",
+      "sourceName": "经济研究",
+      "author": "韩峰、秦思雨、王艺明",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011004",
+      "category": "AI与组织",
+      "tags": [
+        "AI与组织",
+        "数字化",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011005",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "全国统一大市场的创新效应——基于客户地理分散的微观视角",
+      "sourceName": "经济研究",
+      "author": "游家兴、刘乾、秦利宾",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011005",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011006",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "以开放促消费：外资政策改革如何释放内需潜力？",
+      "sourceName": "经济研究",
+      "author": "唐学朋、樊海潮、余林徽",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011006",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011007",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "账期延长、劳动收入份额与居民消费",
+      "sourceName": "经济研究",
+      "author": "李增福",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011007",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011008",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "银行高风险承担与货币政策传导——基于流动性囤积的视角",
+      "sourceName": "经济研究",
+      "author": "项后军、高鹏飞、李欣明、曾琪、段月姣",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011008",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011009",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "基础教育布局、家庭选址与宜居城市建设",
+      "sourceName": "经济研究",
+      "author": "魏守华、吴海峰、黄和",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011009",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-jjyj2026011010",
       "sourceKey": "economic-research",
       "itemType": "paper",
@@ -415,6 +746,25 @@
       "publishedAt": "2026-11-01",
       "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011010",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "三农",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jjyj2026011011",
+      "sourceKey": "economic-research",
+      "itemType": "paper",
+      "title": "制度性风险保障改革何以影响农业适度规模经营？——基于土地规模经营与服务规模经营的双重视角",
+      "sourceName": "经济研究",
+      "author": "杨青、吕秋杭、程宝栋、许庆",
+      "issue": "2026年 第11期",
+      "publishedAt": "2026-11-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJYJ2026011011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJYJ2026011011",
       "category": "农商管理",
       "tags": [
         "农商管理",
@@ -848,6 +1198,158 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-jryj2026010001",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角",
+      "sourceName": "金融研究",
+      "author": "战明华、严匡穗、卢垚",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010001",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010002",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "地缘政治风险、跨境供应链与中国企业债券信用利差",
+      "sourceName": "金融研究",
+      "author": "苏继影、谭小芬、李兴申",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010002",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010003",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "中国企业价格加成和劳动收入份额——基于非中性技术进步视角",
+      "sourceName": "金融研究",
+      "author": "侯成琪、师恩泽、王频",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010003",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010004",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景",
+      "sourceName": "金融研究",
+      "author": "赵艳平、韩颜祯、梁正一",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010004",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010005",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "外贸下乡：自贸试验区农村劳动力增收效应的空间断点研究",
+      "sourceName": "金融研究",
+      "author": "张鹏龙、刘天寒、田皓允、胡羽珊",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010005",
+      "category": "农商管理",
+      "tags": [
+        "农商管理",
+        "三农",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010006",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验",
+      "sourceName": "金融研究",
+      "author": "江轩宇、白鸽、柯俊强、许心缘",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010006",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
+        "资本市场",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010007",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "数据共享与企业创新——来自用户数字足迹的证据",
+      "sourceName": "金融研究",
+      "author": "王瀚迪、黄先海",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010007",
+      "category": "AI与组织",
+      "tags": [
+        "AI与组织",
+        "数字化",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010008",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？",
+      "sourceName": "金融研究",
+      "author": "张栋浩、黄馨雅、董青马",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010008",
+      "category": "AI与组织",
+      "tags": [
+        "AI与组织",
+        "数字化",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-jryj2026010009",
       "sourceKey": "financial-research",
       "itemType": "paper",
@@ -881,6 +1383,24 @@
       "tags": [
         "企业管理",
         "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-jryj2026010011",
+      "sourceKey": "financial-research",
+      "itemType": "paper",
+      "title": "市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据",
+      "sourceName": "金融研究",
+      "author": "石阳、宋佳、杨刚",
+      "issue": "2026年 第10期",
+      "publishedAt": "2026-10-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JRYJ2026010011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JRYJ2026010011",
+      "category": "资本市场",
+      "tags": [
+        "资本市场",
         "最新一期"
       ],
       "rightsStatus": "source_download"
