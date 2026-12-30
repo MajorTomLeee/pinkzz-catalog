@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:19:29.340Z",
+  "generatedAt": "2026-12-30T23:03:14.080Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
@@ -30,7 +30,7 @@
     {
       "sourceKey": "world-economy",
       "ok": true,
-      "count": 2,
+      "count": 7,
       "issue": "2026年 第12期"
     },
     {
@@ -385,6 +385,80 @@
       "rightsStatus": "source_download"
     },
     {
+      "id": "ncp-sjjj2026012001",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "新型举国体制：标识性概念的学理化阐释",
+      "sourceName": "世界经济",
+      "author": "贺俊",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012001",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-sjjj2026012002",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "涉税信息共享、跨境投资监管与企业对外直接投资",
+      "sourceName": "世界经济",
+      "author": "孙浦阳、周圣杰、郑可星",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012002",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-sjjj2026012003",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "出口退税制度创新的双刃剑效应：来自跨境电商的证据",
+      "sourceName": "世界经济",
+      "author": "郭继文、马述忠、房超",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012003",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-sjjj2026012004",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "正确政绩观引领、绩效考核体制转型与生物多样性保护",
+      "sourceName": "世界经济",
+      "author": "韩颜祯、张佳怡、马新啸",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012004",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
       "id": "ncp-sjjj2026012005",
       "sourceKey": "world-economy",
       "itemType": "paper",
@@ -414,6 +488,24 @@
       "publishedAt": "2026-12-01",
       "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012006",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-sjjj2026012007",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "线上流量冲击、要素配置与文旅产业福利效应",
+      "sourceName": "世界经济",
+      "author": "李雅琴、胡宗彪、王许亮、李佳林",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012007",
       "category": "企业管理",
       "tags": [
         "企业管理",
