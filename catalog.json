@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T04:00:05.468Z",
+  "generatedAt": "2026-12-30T13:19:29.340Z",
   "provider": "国家哲学社会科学文献中心公开期刊目录",
   "status": [
     {
@@ -30,8 +30,8 @@
     {
       "sourceKey": "world-economy",
       "ok": true,
-      "count": 7,
-      "issue": "2026年 第11期"
+      "count": 2,
+      "issue": "2026年 第12期"
     },
     {
       "sourceKey": "financial-research",
@@ -377,6 +377,43 @@
       "publishedAt": "2026-12-01",
       "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=JJXJK2026006018&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
       "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=JJXJK2026006018",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-sjjj2026012005",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "从溢出到突破：数字知识流动与企业创新边界",
+      "sourceName": "世界经济",
+      "author": "谢佳松、樊嘉诚",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012005",
+      "category": "企业管理",
+      "tags": [
+        "企业管理",
+        "企业管理",
+        "最新一期"
+      ],
+      "rightsStatus": "source_download"
+    },
+    {
+      "id": "ncp-sjjj2026012006",
+      "sourceKey": "world-economy",
+      "itemType": "paper",
+      "title": "科技成果赋权改革何以推动高校科技成果转化",
+      "sourceName": "世界经济",
+      "author": "王海军、杨薇薇、龚斌磊、刘炎周",
+      "issue": "2026年 第12期",
+      "publishedAt": "2026-12-01",
+      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026012006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026012006",
       "category": "企业管理",
       "tags": [
         "企业管理",
@@ -895,135 +932,6 @@
       "category": "资本市场",
       "tags": [
         "资本市场",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011001",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "政企协同与绿色创新：链长制的硬约束与强牵引",
-      "sourceName": "世界经济",
-      "author": "杜青青、谭小芬、李兴申",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011001",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011002",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "以“购”促“转”：政府数智采购与企业数智化转型",
-      "sourceName": "世界经济",
-      "author": "高华川、石颖、王群勇",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011002",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011003",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "产业链政策与地方现代化产业体系建设：基于链长制的研究",
-      "sourceName": "世界经济",
-      "author": "段巍、周昱彤",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011003",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011004",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "研发税收激励与企业数字资本深化",
-      "sourceName": "世界经济",
-      "author": "汪洋、郭玲",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011004",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011005",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "出行市场准入与消费性服务业扩张",
-      "sourceName": "世界经济",
-      "author": "肖翰、徐翘楚、邹红、宋泽",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011005",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011006",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "后人口转变时期的产业结构重塑",
-      "sourceName": "世界经济",
-      "author": "马超、都阳",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011006",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
-        "最新一期"
-      ],
-      "rightsStatus": "source_download"
-    },
-    {
-      "id": "ncp-sjjj2026011007",
-      "sourceKey": "world-economy",
-      "itemType": "paper",
-      "title": "投资于运动：青少年体育锻炼与成年劳动力市场表现",
-      "sourceName": "世界经济",
-      "author": "徐明",
-      "issue": "2026年 第11期",
-      "publishedAt": "2026-11-01",
-      "originalUrl": "https://www.ncpssd.cn/Literature/articleinfo?id=SJJJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-      "downloadUrl": "https://www.ncpssd.cn/Literature/readurl?id=SJJJ2026011007",
-      "category": "企业管理",
-      "tags": [
-        "企业管理",
         "最新一期"
       ],
       "rightsStatus": "source_download"
